@@ -1,0 +1,4 @@
+# Django 5.2 = LTS-Version (Langzeit-Support bis April 2028)
+Django>=5.2,<5.3
+# Liest Einstellungen aus der .env-Datei
+django-environ>=0.12

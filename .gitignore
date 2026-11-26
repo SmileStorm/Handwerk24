@@ -1,0 +1,19 @@
+# Virtuelle Umgebung
+.venv/
+
+# Geheimnisse – NIEMALS committen!
+.env
+
+# Lokale Datenbank und Uploads
+db.sqlite3
+media/
+staticfiles/
+
+# Python-Zwischendateien
+__pycache__/
+*.pyc
+
+# Editor / Betriebssystem
+.vscode/
+.idea/
+.DS_Store
